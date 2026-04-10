@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Minha Loja</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="header">
+    <div class="nav-container">
+      <div class="logo">MinhaLoja</div>
+
+    <nav class="nav" id="nav">
+      <a href="index.html">Início</a>
+      <a href="login.html">Entrar</a>
+      <a href="cart.html">
+        Carrinho (<span id="cart-count">0</span>)
+      </a>
+        <a href="register.html" class="btn-register">Cadastrar</a>
+    </nav>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+    
+  </header>
+
+  <!-- MAIN -->
+<main class="container">
+  <h1 class="title">Ofertas do dia</h1>
+
+  <!-- 🔍 Pesquisa -->
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Buscar produto..."
+    class="search-input"
+  />
+
+  <!-- 📂 Categorias -->
+  <div class="categories">
+    <button data-category="all">Todos</button>
+    <button data-category="Periféricos">Periféricos</button>
+    <button data-category="Monitores">Monitores</button>
+    <button data-category="Hardware">Hardware</button>
+  </div>
+
+  <!-- 🛍 Produtos -->
+  <section class="products" id="products"></section>
+</main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    © 2026 - Minha Loja
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
